@@ -424,6 +424,21 @@ body:has(.is-dragged) .hero-frame-main {
   position: relative;
 }
 
+.image-expand {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.panel-hidden .image-expand {
+  cursor: zoom-out;
+}
+
 /* Hover-Feedback on Hero */
 
 .hero-frame-persona img,
