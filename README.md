@@ -23,6 +23,11 @@ Technologien: Figma, Git/GitHub, Media Queries, HTML, CSS, JavaScript und HTMX <
     ├── icons/              Icons
     ├── thumbs/             Vorschaubilder (Thumbnails)
 ```
+
+#### git-Workflow
+- Versionsverwaltung erfolgte mittels Git/GitHub
+- Für jedes Feature, jede Abwandlung o.ä. wurde ein Commit definiert und dieser direkt im main-Branch gepusht.
+- Änderungen aufgrund vom gegebenen Feedback oder der Barrierefreiheitanalyse wurde gesondert dokumentiert, committet und gepushed. 
 ___
 
 ### Inhaltsverzeichnis
@@ -232,6 +237,27 @@ Tablet: max-width: 50em (800 px) und Mobile: max-width: 25em (400 px)
 - Drag-and-Drop für `persona.html` (siehe Seitenübersicht III)
 - Vogelgesang-Button für `index.html` (Seitenübersicht II)
 
+### JavaScript-Funktionalität
+Für die JavaScript logiken wurde lediglich Vanilla JS verwendet.
+
+- Pfeiltasten-Navigation mit Ausnahme für Eingabefelder
+- Theme-Toggle inkl. Erkennung der Systemeinstellung
+- Spracheinstellung: Übersetzungen über data-trans-Schlüssel, Zustand über aria-pressed
+- Point-and-Click Extend: Vergrößern und Verkleinern der Illustrationen von `persona.html` und `equipment.html` (aria-expanded)
+- Pause-/Play-Button des Hintergrundvideos in `music.html`
+- Videoauswahl im Videoplayer in `videos.html`
+- Formularvalidierung mit Fehlertexten und Weiterleitung auf `success.html` in `contact.html`
+
+### Refactorings
+- Teilung von styles.css in Erarbeitungsphase. Dabei erhielten alle Seiten unter css/pages/ individuelle css-Dateien.
+- Nachträgliche Einführung von CSS Nesting
+- Umwandlung von px zu rem
+- Bereinigung von HTML (passendere Tags, figure statt img, footer im body), Metadaten und Texten
+- Anpassung der Dateiformate -> moderner (AVIF) inkl. Anpassung von Dateigrößen und Bereinigung ungenutzter Assets
+- Zentrale Steuerung des Rasters über Custom Properties statt duplizierter Regeln
+- Wiederverwendbare Komponenten über HTMX statt Duplikaten in jeder Seite
+- Icons und Logo im Dark Mode über einen Filter statt separater Grafiken
+
 ### Eigenschaften für Barrierefreiheit
 - Semantisches HTML und eindeutige Überschriftenstruktur
 - Tastaturbedienbarkeit: Dropdowns über :focus-within, Pfeiltasten-Navigation, alle Aktionen über Buttons und Links erreichbar
@@ -244,7 +270,6 @@ Tablet: max-width: 50em (800 px) und Mobile: max-width: 25em (400 px)
 - Theme Toggle wahrt Systemeinstellung
 - Eindeutige IDs
 - Geprüft mit WAVE und Lighthouse
-
 
 ## Fazit
 Das Ergebnis des 3-monatigen Creative Labs ist, wie in der Konzeptionsphase angestrebt, eine Webpräsenz für die Künstlerpersona jen. Aus dem ursprünglichen Konzept ist eine vollwertige Website entstanden, die neben den geplanten Funktionen weitere umfasst, die erst durch das hinzugewonnene Wissen möglich wurden.
