@@ -25,7 +25,7 @@ Technologien: Figma, Git/GitHub, Media Queries, HTML, CSS, JavaScript und HTMX <
 ```
 
 #### git-Workflow
-- Versionsverwaltung erfolgte mittels Git/GitHub
+- Die Versionsverwaltung erfolgte mit Git/GitHub
 - Für jedes Feature, jede Abwandlung o.ä. wurde ein Commit definiert und dieser direkt im main-Branch gepusht.
 - Änderungen aufgrund vom gegebenen Feedback oder der Barrierefreiheitanalyse wurde gesondert dokumentiert, committet und gepushed. 
 ___
