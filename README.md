@@ -1,12 +1,13 @@
 # Creative Lab: Web-Programmierung (DLBUXPWP01)
 
-Eine responsive Website für die Künstlerpersona [jen](https://www.youtube.com/@xunreachablee), umgesetzt im Rahmen des Creative Labs „Web-Programmierung“ für den B.A. UX-Design an der IU Internationale Hochschule. Das Gestaltungskonzept orientiert sich an einem Album-Booklet und verbindet Inhalte mit Illustrationen mittels eines Bento-Grids.
+Im Rahmen des Creative Labs „Web-Programmierung“ für den B.A. UX-Design an der IU Internationale Hochschule wurde eine responsive Website für die Künstlerpersona [jen](https://www.youtube.com/@xunreachablee) umgesetzt. Das Gestaltungskonzept orientiert sich an einem Album-Booklet und verbindet Inhalte mit Illustrationen mittels eines Bento-Grids.
 
 Technologien: Figma, Git/GitHub, Media Queries, HTML, CSS, JavaScript und HTMX <br>
 [Live-Pages](https://iu-webprogrammierung.github.io/2026-09-website-jendoescoding-ui/) · [Figma-Datei](https://www.figma.com/design/ebjMQUW34owW2KuN6oWJDJ/Web-Programmierung?node-id=0-1&t=KXtZlQXSAG1KD8rG-1)
 
 #### Projektstruktur
-```├── index.html, about.html, persona.html, music.html, videos.html,
+```
+├── index.html, about.html, persona.html, music.html, videos.html,
 │   lyrics.html, goodguy.html, equipment.html, contact.html,
 │   policy.html, success.html, 404.html
 ├── script.js
@@ -29,39 +30,40 @@ ___
 - [Konzeptionsphase](https://github.com/IU-Webprogrammierung/2026-09-website-jendoescoding-ui#Konzeptionsphase)
 - [Erarbeitungsphase](https://github.com/IU-Webprogrammierung/2026-09-website-jendoescoding-ui#Erarbeitungsphase)
 - [Finalisierungsphase](https://github.com/IU-Webprogrammierung/2026-09-website-jendoescoding-ui#Finalisierungsphase)
-- [Finale Abgabe](https://github.com/IU-Webprogrammierung/2026-09-website-jendoescoding-ui#Projektübersicht)
+- [Projektübersicht](https://github.com/IU-Webprogrammierung/2026-09-website-jendoescoding-ui#Projektübersicht)
 
 ___
 
 ## Konzeptionsphase
-In dieser Phase wurde für die Erarbeitung eines Konzepts die folgenden Schritte durchlaufen: Recherche, Entwurf, Umsetzung.
+In dieser Phase wurden für die Erarbeitung eines Konzepts die folgenden Schritte durchlaufen: Recherche, Entwurf, Umsetzung.
 
-#### Verlauf der Phase
+### Verlauf der Phase
 **Recherche**
 - Sammlung bisheriger Release-Illustrationen und Auswahl eines stilprägenden Hero-Bildes (heroimagejen.avif)
-- Brainstorming in Notion (z. B. infrage kommende Inhalte wie u.a. Fotogalerie, FAQ zum kreativen Prozess, Inspiration) und Priorisierung nach Relevanz für Fans, Business Partner und Interessierte
+- Brainstorming in Notion (z. B. infrage kommende Inhalte wie u.a. Fotogalerie, FAQ zum kreativen Prozess, Inspiration, ...) und Priorisierung nach Relevanz für Fans, Business Partner und Interessierte
 - Layout-Recherche über Pinterest -> daraus entstand die Idee des Album-Booklets inkl. Recherche bzw. Auswahl des Bento-Grids als passende Umsetzung
 
 **Entwurf**
 - Entwicklung eines eigenen Logos. Wichtig dabei: Das Logo muss auch in kleinen Größen lesbar sein (bspw. als Wasserzeichen und/oder auf Album-Covern)
 - Erstellung einer Sitemap -> Netzstruktur, um von jeder Seite aus beliebig zu springen.
 - Erstellung von Skizzen, die anschließend in Wireframes in Figma (zunächst lediglich für Desktop) abgeleitet wurden
-- Erkenntnis aus den Wireframes: Ideen wie die Galerie lassen sich passiv über einen Hero-Frame auf (fast) jeder Seite einbringen, um so jede Seite zu individualisieren
+
+Erkenntnis aus den Wireframes: Ideen wie die Galerie lassen sich passiv über einen Hero-Frame auf (fast) jeder Seite einbringen, um so jede Seite zu individualisieren
 
 **Umsetzung**
-- Einrichtung von GitHub und GitHub Pages
-- Überführung in HTML und CSS in Visual Studio Code
+- Einrichtung von GitHub und GitHub Pages mithilfe von Live-Tutorium
+- Grobe Überführung in HTML und CSS in Visual Studio Code
 
-#### Seitenübersicht
+### Seitenübersicht
 
 | Page | File-Name | Content
 |------|-----|-----|
-| Start | `index.html` | Startpunkt und Übersicht aktueller Projekte  |
+| Start | `index.html` | Startpunkt und Übersicht aktueller Projekte |
 | About Me | `about.html` | Inhalte über die Künstlerpersona: Anfänge, Meilensteine, künftige Ziele |
 | Persona | `persona.html` | Übersicht erstellter Illustrationen sowie Charakterreferenzen zur eigenen Erstellung |
 | Music | `music.html` | Übersicht aktueller Streaming Dienste und neuster Uploads |
 | Videos | `video.html` | Persönliche Favoriten mit Angabe von Rolle innerhalb des kreativen Prozesses |
-| Lyrics | `lyrics.html` | Übersicht erarbeiteter Lyrics |
+| Lyrics | `lyrics.html` | Übersicht von eigenen Translyrics |
 | Equipment | `equipment.html` | Übersicht verwendeter Hard- und Software innerhalb des kreativen Prozesses |
 | Contact | `contact.html` | Kontaktformular |
 | Privacy Policy | `policy.html` | Aufklärung bzgl. Erhebung von persönlichen Daten durch Kontaktformular |
@@ -72,56 +74,56 @@ ___
 ## Erarbeitungsphase
 In dieser Phase wurde das erarbeitete Konzept verfeinert und mithilfe der folgenden Schritte umgesetzt: Iteration, Umsetzung & Evaluation.
 
-#### Verlauf der Phase
+### Verlauf der Phase
 **Iteration**
-- Inklusion und Umsetzung von Feedback aus Abgabe 1
-    - Dateigrößen angepasst
-    - YouTube-Embeds korrigiert
-    - footer-Element in body eingefasst
-    - Metadaten und Texte bereinigt
-    - Radiobutton in Checkbox umgewandelt (`contact.html`)
-    - Pfeilnavigation korrigiert
+Inklusion und Umsetzung von Feedback aus Abgabe 1
+- Angepasst der Dateigrößen der Assets
+- Korrektur YouTube-Embed & Pfeilnavigation
+- footer-Element in body eingefasst
+- Bereinigung der Metadaten und Texte
+- Umwandlung von Radiobutton zu Checkbox (`contact.html`)
 
 **Umsetzung**
-- Planung der Workload mit 80/20-Methode
-- Implementierung von Komponenten mittels HTMX
-- Auf- und Ausbau von Navigation, Footer, Dropdowns und Pfeilnavigation
-- Seitenweiser Auf- und Ausbau von allen weiteren Seiten inkl. Einbringung von Ideen (siehe Seitenübersicht)
+- Weitere Planung der Workload mittels 80/20-Methode
+- Implementierung von Komponenten mittels HTMX (als Teil des dritten Live-Tutorium)
+- Auf- und Ausbau von Navigation inkl. Dropdowns Transitions, Footer und Pfeilnavigation
+- Weiterer Auf- und Ausbau von allen noch fehlenden Seiten inkl. Iterationen von Ideen (siehe Seitenübersicht II)
+- Implementierung einer einzelnen Lyrics-Seite (`goodguy.html`) als Proof of Concept
 - Aufteilung der styles.css in Seiten spezifische css-Dateien
 - Umsetzung eines Breakpoints (800px / Tablet)
 
 **Evaluation**
-- Die in der ersten Phase erarbeiteten Gestaltungslösungen für videos, lyrics, goodguy, equipment und contact passten nur bedingt zum umgesetzten Stil der Seite und wurden iterativ überarbeitet
+- Die in der Konzeptionsphase erarbeiteten Layouts für videos, lyrics, equipment und contact passten nur bedingt zum wirklich umgesetzten Stil. Somit wurden diese Seiten allesamt iterativ überarbeitet
 
-#### Seitenübersicht
+### Seitenübersicht II
 
 | Page | Content
 |------|-----|
-| *NEU* Good Guy | Ausarbeitung einer neuen Seite mit Translyrics und YouTube-Video Embed. Bei der Erarbeitung kam die Idee auf, dass Read-/Sing-Along möglich sein sollte. Somit wurde das Video zunächst sticky gemacht, um sowohl das Video als auch den Lyrics gleichzeitig sehen zu können |
-| Music | Thematisch passendes Hintergrundvideo mit Pause-/Play-Button inkl. eingebettetes YouTube-Video mit Titel und Rolle |
+| *NEU* Good Guy | Ausarbeitung einer Lyric-Seite inkl. YouTube-Video Embed. Bei der Erarbeitung kam die Idee auf, dass ein Read-/Sing-Along möglich sein soll. Somit wurde das Video zunächst sticky gemacht, um sowohl das Video als auch den Lyrics beim Scrollen sehen zu können |
+| Music | Implementierung von einem thematisch passenden Hintergrundvideo inkl. Pause-/Play-Button sowie YouTube-Embed mit Titel und Rolle |
 | Lyrics | Neue Gestaltunglösung zur Vereinheitlichung der Stilrichtung, inkl. „coming soon“ statt Weiterleitung auf `404.html` |
 | Equipment | Neu Gestaltunglösung in Anlehnung an `lyrics.html` & `persona.html` |
 | Kontakt | Neue Gestaltunglösung zur Vereinheitlichung der Stilrichtung |
 
-Verworfen: Pause-/Play-Button, mit dem über die Startseite Vogelgesang abgespielt wurde.
+*Verworfen:* Pause-/Play-Button, mit dem über die Startseite Vogelgesang abgespielt wurde.
 Dieser wurde letztendlich für `music.html` so angepasst, dass das Hintergrundvideo pausiert werden kann.
 
 ___
 
 ## Finalisierungsphase
-In dieser Phase wurde das Konzept und die damit verknüpfte Webpräsenz finalisiert und mittels Tools auf Barrierefreiheit geprüft. Dabei wurden folgende Schritte durchlaufen: Iteration, Brainstorming, Umsetzung & Evaluation.
+In dieser Phase wurde das Konzept und die damit verknüpfte Webpräsenz finalisiert und mittels WAVE und Lighthouse auf Barrierefreiheit geprüft. Dabei wurden folgende Schritte durchlaufen: Iteration, Brainstorming, Umsetzung & Evaluation.
 
-#### Verlauf der Phase
+### Verlauf der Phase
 **Iteration**
-- Inklusion und Umsetzung von Feedback aus Abgabe 2
-    - Umwandlung von div-tags in passenderere tags
-    - Umwandlung von img in figure
-    - Anpassung der verwedeten Dateitypen in modernere Formate
-    - Implementierung von defer
-    - Formularvalidierung inkl. Fehlertexte
-    - Von px auf rem
-    - CSS Nesting
-    - Assets und Code bereinigt
+Inklusion und Umsetzung von Feedback aus Abgabe 2
+- Unwandlung von div-tags in passenderere tags
+- Umwandlung von img in figure
+- Anpassung der verwedeten Dateitypen in modernere Formate (AVIF)
+- Implementierung von defer
+- Formularvalidierung
+- Umwandlung von Größen: von px auf rem
+- Verwendung von CSS Nesting
+- Bereinigung von Assets und Code
 
 **Brainstorming**
 - Recherche und Priorisierung von weiteren Features
@@ -134,18 +136,22 @@ In dieser Phase wurde das Konzept und die damit verknüpfte Webpräsenz finalisi
 **Evaluation**
 - Barrierefreiheitsanalyse mit WAVE und Lighthouse
 
-#### Seitenübersicht inkl. Abwandlungen
+### Seitenübersicht III
 
 | Page | Content
 |------|-----|
+| Alle Seiten | Implementierung von einem Dark Mode. Assets wie u.a. das Logo sowie die Pfeile der Navigation werden farblich per Filter angepasst |
+| Alle Seiten | Implementierung einer Spracheinstellung -> DE/EN. Die Übersetzung wurde mit Schlüsseln und JavaScript realisiert |
 | Persona & Equipment | Subtiler Hover für Illustrationen, um diese zu erweitern |
-| Good Guy | Verfeinerung des Layouts -> Anstatt das Video sticky zu machen wurde nun das Layout an Persona / Equipment angelehnt |
+| Good Guy | Verfeinerung des Layouts -> Anstatt das Video lediglich sticky zu machen wurde dieses nun an das Layout von Persona / Equipment in Form eines Hero-Frames angelehnt |
 | Music | Aufgrund der Barrierefreiheitsanalyse wurde der Kontrast hier angepasst |
 | Videos | Verfeinerung des Layouts -> Implementierung von einem "Videoplayer", wo das ausgewählte Video sichtbar und erkenntlich markiert wird, während die anderen jederzeit (separat) ausgewählt werden können |
-| Kontakt | Implementierung von einer Validierung inkl. Errortexte bei fehlenden Eingaben |
+| Kontakt | Implementierung von Errortexten bei fehlenden Eingaben und der Anforderung, die Checkbox abzuhaken |
+
+*Verworfen:* Zunächst war die Erweiterung der Illustrationen als Drag-and-Drop Feature angedacht. Dabei stellte sich die Umsetzung komplizierter heraus als gedacht. Als Workaround wurde dieses Feature umgewandelt in einen Point-and-Click extend.
 
 ## Ergebnisse der Barrierefreiheitsanalyse
-Für diese Barrierefreiheitsanalyse wurden WAVE (Browsererweiterung) in einem Zen Browser und Lighthouse in Edge verwendet.
+Für diese Barrierefreiheitsanalyse wurden die Browserextension "WAVE" in einem Zen Browser und Lighthouse in Edge verwendet. Die Werte, die unten aufgeführt sind, sind die finalen Werten nach insgesamt 2 Überprüfungen und Iterationszyklen.
 
 **Desktop (1920 x 1080px)**
 
@@ -183,54 +189,60 @@ Für diese Barrierefreiheitsanalyse wurden WAVE (Browsererweiterung) in einem Ze
 ___
 
 ## Projektübersicht
-Der finale Stand der Webpräsenz, gegliedert nach Layout, Interaktion, Technik und Qualitätssicherung.
+Dieser Abschnitt greift den finalen Stand der Webpräsenz auf und dient als Überblick über das gesamte Projekt und dessen Eigenschaften.
 
-#### Layout
-- Angestrebtes Bento-Grid wurde mittels eines Desktop-Raster mit 12.5rem 1fr 1fr (Navigation, Inhalt, Hero-Frame) und Zeilen mit minmax(0, 1fr) realisiert
-- Innerhalb des Grids scrollt lediglich der Inhalt der Pages und nicht die gesamte Seite (100dvh, overflow)
+### Layout
+Das angestrebte Bento-Grid wurde mittels eines Desktop-Raster mit 12.5rem 1fr 1fr (Navigation, Inhalt, Hero-Frame) und Zeilen mit minmax(0, 1fr) realisiert
+
+**Besonderheiten**
+- Innerhalb des Grids scrollt lediglich der Inhalt der jeweiligen Page und nicht die gesamte Seite (100dvh + overflow)
 - Custom Properties (--content-row und --footer-row) steuern, in welcher Zeile Inhalt und Footer liegen. Seiten ohne Hero-Frame setzen nur die Variablen neu, statt jede Regel zu duplizieren
-- Jede Seite folgt über einen Hero-Frame einem eigenen dekorativen Thema (Booklet-Gedanke)
+- Fast jede Seite verfügt über einen Hero-Frame mit einer individuellen Illustration, die für bereits existierende Musik Releases verwendet wurde
 
-#### Responsivität
-Tablet: max-width: 50em (800 px) /// Mobile: max-width: 25em (400 px)
+### Responsivität
+Für die Webpräsenz wurden insgesamt zwei Breakpoints per Media Query definiert:
+Tablet: max-width: 50em (800 px) und Mobile: max-width: 25em (400 px)
+
+**Besonderheiten**
 - Die Breakpoints umfassen zwei Spalten mit auto-Zeilen für Logo, Navigation, Hero und Footer sowie einer flexiblen Inhaltszeile (minmax(0, 1fr))
-- Die Navigation wird zur horizontal umbrechenden Leiste. Die Dropdowns sind dauerhaft aufgeklappt
-- Die Position von Sprachumschalter und Dark-Mode-Schalter wurde für Mobile verschoben, sodass sie sich nicht überlagern
-- Spezifische Seiten haben individuelle Layouts erhalten:
-    - Videos: einspaltig mit den Bereichen stage, info, thumbs
-    - Good Guy: Video oben, scrollende Lyrics darunter
-    - Equipment: Typ und Name untereinander
-    - About: einspaltiger Text (auf Desktop zweispaltig)
+- Die Navigation ist für beide Breakpoints als horizontal umbrechenden Leiste realisiert. Dabei sind die Dropdowns aufgrund fehlendem Hover bei Mobile-Geräten dauerhaft sichtbar
+- Die Position von Spracheinstellung und Dark-Mode variiert von 800px und 400px, sodass die beiden Feature sich nicht überlagern
 - Typografie und Abstände sind durch rem skalierbar, Videohöhe über clamp()
+- Insgesamt vier Seiten haben ein gesondertes Layout erhalten:
+    - About: Um eine verbesserte Lesbarkeit zu gewährleisten, wurde aus einem zweispaltigen Layout ein einspaltiges
+    - Videos: Um die Auswahl der Videos zu vereinfachen, wurden aus einem zweispaltigen Layout ein einspaltigs inkl. stage, info und thumbnails
+    - Good Guy: Um die Lesbarkeit für Read-/Sing-Along zu gewährleisten, wurde das Video als Hero-Frame verankert, sodass der Lyrics darunter scrollt.
+    - Equipment: Um die Lesbarkeit zu gewährleisten wurden das Equipment und der Name untereinander aufgelistet
 
-#### Features
-| Feature | Umsetzung
+### Überblick aller Features
+| Feature | Beschreibung
 |------|-----|
-| Durchblättern | Navigation mit Pfeiltasten inkl. gesonderter Steuerung für contact.html, damit Tippen im Textfeld nicht die Seite wechselt |
-| Pfeil-Buttons | Zurück/Weiter auf jeder Seite |
-| Dropdown-Navigation | About und Music, per Hover und Tastaturfokus (:focus-within) |
-| Dark Mode | Toggle, erkennt beim ersten Besuch die Systemeinstellung |
-| Mehrsprachigkeit | Toggle für Englisch und Deutsch |
-| Illustrationen vergrößern | Klick auf das Hero-Bild blendet den Textbereich aus, Cursor wechselt zwischen zoom-in und zoom-out (Persona, Equipment) |
-| Hintergrundvideo | Pause/Play-Button auf music.html |
-| Videoplayer | Auswahl über Thumbnails auf videos.html, aktives Video wird markiert |
-| Read-/Sing-Along | Video und Lyrics gleichzeitig sichtbar auf goodguy.html |
-| Kontaktformular | Pflichtfelder, Datenschutz-Einwilligung, Validierung mit Fehlertexten, Weiterleitung auf success.html |
+| "Durchblättern" | Mithilfe der Pfeiltasten kann die Webpräsenz ähnlich wie ein Booklet durchgeblättert werden. Die Steuerung ist für contact.html gesondert, um das ungewollte Wechseln der Seite zu vermeiden. |
+| Dropdown | Hauptmenüpunkte, die über Unterpunkte verfügen über eine Dropdown Transition, die per per Hover und Tastaturfokus (:focus-within) aktiviert wird |
+| Theme Toggle | Toggle, um zwischen Light und Dark Mode zu wechseln. Dabei wird erkannt, welche Systemeinstellungen beim ersten Besuch präferiert sind |
+| Mehrsprachigkeit | Toggle, um zwischen Englisch und Deutsch zu wechseln. Das ganze wurde mit JavaScript und Schlüssel (data-trans) realisiert |
+| Illustrationen erweitern | In den Seiten `persona.html` und `equipment.html` kann per klick das Hero-Bild erweitert werden. Dabei wird der Textbereich ausgeblendet. Der Cursor wechselt zwischen zoom-in und zoom-out |
+| Hintergrundvideo | Die Seite `music.html` verfügt über einen Pause/Play-Button, um das Hintergrundvideo (passend zum Musik Release) zu pausieren oder abzuspielen |
+| Videoplayer | Die Seite `videos.html` verfügt über einen Videoplayer, welcher das ausgewählte Video hervorhebt und die weiteren per Thumbnail weiterhin auflistet. Es kann beliebig zwischen den Videos gewechselt werden und sogar auf die Streaming-Service Releases geklickt werden. |
+| Read-/Sing-Along | Die Seite `goodguy.html` verfügt über ein sinniges Layout, wo sowohl Video als auch Lyrics gleichzeitig sichtbar sind, sodass man beides verfolgen kann |
+| Kontaktformular | Die Seite `contact.html` verfügt über Pflichtfelder, einer verpflichtenden Datenschutz-Einwilligung sowie einer Validierung mit Fehlertexten und einer Weiterleitung auf `success.html` |
 
 **Verworfene Interaktionen**
-- Drag-and-Drop für persona.html: zusätzliche Icons wiesen nur bedingt auf die Interaktion hin und waren teils störend. Ersetzt durch Point-and-Click direkt auf den Illustrationen mit subtilem Hover-Effekt
-- Vogelgesang-Button auf der Startseite: wegen Doppelung zum Hintergrundvideo auf music.html verworfen
+- Drag-and-Drop für `persona.html` (siehe Seitenübersicht III)
+- Vogelgesang-Button für `index.html` (Seitenübersicht II)
 
-#### Barrierefreiheit
+### Eigenschaften für Barrierefreiheit
 - Semantisches HTML und eindeutige Überschriftenstruktur
 - Tastaturbedienbarkeit: Dropdowns über :focus-within, Pfeiltasten-Navigation, alle Aktionen über Buttons und Links erreichbar
 - Sichtbarer Fokus: :focus-visible mit Outline und zusätzlichem Schatten in Textfarbe, damit der Fokus auf hellen und dunklen Hintergründen erkennbar bleibt
 - ARIA: aria-current="page" in der Navigation, aria-pressed beim Sprachumschalter, aria-expanded und aria-controls beim Vergrößern der Illustrationen, aria-label am Dialog, aria-labelledby an den Bereichen
 - visually-hidden für Texte, die nur Screenreader benötigen (z. B. Namen der Streaming-Dienste neben den Icons)
 - Alternativtexte für alle Bilder
-- Erhöhter Kontrast auf music.html, Hintergrundvideo pausierbar
-- Dark Mode respektiert die Systemeinstellung
+- Wahrung von Kontrast
+- Bewegliche Elemente individualisierbar bzw. pausierbar
+- Theme Toggle wahrt Systemeinstellung
 - Eindeutige IDs
+- Geprüft mit WAVE und Lighthouse
 
 
 ## Fazit
