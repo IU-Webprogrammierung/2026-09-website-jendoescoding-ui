@@ -132,6 +132,7 @@ Inklusion und Umsetzung von Feedback aus Abgabe 2
 - Implementierung von Dark Mode
 - Implementierung von Mehrsprachigkeit
 - Implementierung von vergrößerbaren Illustrationen
+- Erstellung und Implementierung eines Favicons
 
 **Evaluation**
 - Barrierefreiheitsanalyse mit WAVE und Lighthouse
